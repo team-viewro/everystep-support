@@ -1,0 +1,22 @@
+# Everystep
+
+> Everystep is an iPhone app that reads the date and place saved in your photos, puts them on your own travel map, and groups them into trips. It works on the device, with no account and no ads.
+
+- Requires: iPhone with iOS 17 or later
+- Price: free; Everystep Pro is an optional one-time purchase (US$4.99 in the US) that adds two map styles and poster export
+- Languages: English, Korean, Japanese, Simplified and Traditional Chinese, Spanish, French, German, Portuguese, Italian
+- App Store: https://apps.apple.com/app/id6839575361
+
+## Pages
+
+- [English](https://team-viewro.github.io/everystep-support/en/)
+- [한국어](https://team-viewro.github.io/everystep-support/ko/)
+- [日本語](https://team-viewro.github.io/everystep-support/ja/)
+- [简体中文](https://team-viewro.github.io/everystep-support/zh-hans/)
+- [繁體中文](https://team-viewro.github.io/everystep-support/zh-hant/)
+- [Español](https://team-viewro.github.io/everystep-support/es/)
+- [Français](https://team-viewro.github.io/everystep-support/fr/)
+- [Deutsch](https://team-viewro.github.io/everystep-support/de/)
+- [Português](https://team-viewro.github.io/everystep-support/pt/)
+- [Italiano](https://team-viewro.github.io/everystep-support/it/)
+- [Support](https://team-viewro.github.io/everystep-support/)
